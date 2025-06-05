@@ -1,0 +1,1 @@
+This page should describe interaction between different services. The services should be defined in [home](https://github.com/evops-sum25/evops/wiki) page
