@@ -20,6 +20,7 @@ We have 6 different repository in our organization:
 - android (TODO)
 - ML (TODO)
 - [client-extension](https://github.com/evops-sum25/evops-client-ext)(All shared files and data)
+
 And finally current repository, which contains other repositiries, and is needed to run the app.
 ### Services
 
